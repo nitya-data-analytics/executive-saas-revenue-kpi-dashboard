@@ -92,12 +92,6 @@ The full set covers Total MRR, the four movement components, Net New MRR, NRR %,
 - Table of top movers for the selected slice, with the customer-level movement columns exposed.
 - Consistent corporate theme: single accent colour per plan tier, aligned card heights, 12pt minimum label size, and whitespace used to group rather than borders.
 
-## Screenshots
-
-| Executive scorecard | Drill-through detail |
-| --- | --- |
-| ![Executive scorecard](docs/scorecard.png) | ![Drill-through detail](docs/drillthrough.png) |
-
 ## Key findings
 
 From the generated sample dataset. Re-run the views against real billing data before quoting anything commercially.
