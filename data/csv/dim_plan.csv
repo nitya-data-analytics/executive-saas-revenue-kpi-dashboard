@@ -1,0 +1,8 @@
+plan_name,plan_tier,billing_frequency,list_price_monthly
+Starter Monthly,Starter,Monthly,49.0
+Starter Annual,Starter,Annual,41.0
+Growth Monthly,Growth,Monthly,199.0
+Growth Annual,Growth,Annual,166.0
+Scale Monthly,Scale,Monthly,499.0
+Scale Annual,Scale,Annual,416.0
+Enterprise Annual,Enterprise,Annual,1999.0

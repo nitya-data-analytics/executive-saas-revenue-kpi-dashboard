@@ -1,0 +1,133 @@
+// ============================================================================
+// Project: Executive SaaS & Revenue KPI Dashboard
+// File: powerbi/measures.dax
+// Purpose: All DAX measures for the report, kept in a dedicated _Measures table.
+//
+// Model assumptions
+// - fact_mrr_movements is filtered to one month by dim_date; mrr_balance is
+//   therefore the MRR for that month, not a running total.
+// - dim_date must be marked as the date table for time intelligence to work.
+// - Relationships are 1-to-many, single direction, from each dimension to the fact.
+// ============================================================================
+
+
+// ---------------------------------------------------------------------------
+// 1. Core MRR measures
+// ---------------------------------------------------------------------------
+Total MRR = SUM ( fact_mrr_movements[mrr_balance] )
+
+New MRR = SUM ( fact_mrr_movements[new_mrr] )
+
+Expansion MRR = SUM ( fact_mrr_movements[expansion_mrr] )
+
+Contraction MRR = SUM ( fact_mrr_movements[contraction_mrr] )
+
+Churned MRR = SUM ( fact_mrr_movements[churn_mrr] )
+
+Net New MRR =
+    [New MRR] + [Expansion MRR] - [Contraction MRR] - [Churned MRR]
+
+Starting MRR = [Total MRR] - [Net New MRR]
+
+
+// ---------------------------------------------------------------------------
+// 2. Retention
+// ---------------------------------------------------------------------------
+NRR % =
+VAR StartingMRR = [Starting MRR]
+RETURN
+    IF (
+        StartingMRR > 0,
+        DIVIDE (
+            StartingMRR + [Expansion MRR] - [Contraction MRR] - [Churned MRR],
+            StartingMRR
+        )
+    )
+
+GRR % =
+VAR StartingMRR = [Starting MRR]
+RETURN
+    IF (
+        StartingMRR > 0,
+        DIVIDE ( StartingMRR - [Contraction MRR] - [Churned MRR], StartingMRR )
+    )
+
+
+// ---------------------------------------------------------------------------
+// 3. Growth and variance
+// ---------------------------------------------------------------------------
+MRR Previous Month =
+CALCULATE ( [Total MRR], DATEADD ( dim_date[full_date], -1, MONTH ) )
+
+MoM Growth % =
+VAR PreviousMRR = [MRR Previous Month]
+RETURN
+    IF ( PreviousMRR > 0, DIVIDE ( [Total MRR] - PreviousMRR, PreviousMRR ) )
+
+MoM Variance = [Total MRR] - [MRR Previous Month]
+
+MoM Variance Status =
+VAR Variance = [MoM Variance]
+RETURN
+    SWITCH (
+        TRUE (),
+        Variance > 0, "▲ Growth",
+        Variance < 0, "▼ Decline",
+        "● Flat"
+    )
+
+
+// ---------------------------------------------------------------------------
+// 4. Customers
+// ---------------------------------------------------------------------------
+Active Customers =
+CALCULATE (
+    DISTINCTCOUNT ( fact_mrr_movements[customer_key] ),
+    fact_mrr_movements[is_active] = 1
+)
+
+Churned Customers =
+CALCULATE (
+    DISTINCTCOUNT ( fact_mrr_movements[customer_key] ),
+    fact_mrr_movements[churn_mrr] > 0
+)
+
+Starting Customers = [Active Customers] - [Churned Customers] + [New Customers]
+
+New Customers =
+CALCULATE (
+    DISTINCTCOUNT ( fact_mrr_movements[customer_key] ),
+    fact_mrr_movements[new_mrr] > 0
+)
+
+Logo Churn % =
+VAR StartingCount = [Starting Customers]
+RETURN
+    IF ( StartingCount > 0, DIVIDE ( [Churned Customers], StartingCount ) )
+
+ARPA =
+DIVIDE ( [Total MRR], [Active Customers] )
+
+
+// ---------------------------------------------------------------------------
+// 5. Presentation helpers
+// ---------------------------------------------------------------------------
+MRR Display =
+VAR Value = [Total MRR]
+RETURN
+    SWITCH (
+        TRUE (),
+        ABS ( Value ) >= 1000000, "$$" & FORMAT ( Value / 1000000, "0.00" ) & "M",
+        ABS ( Value ) >= 1000, "$" & FORMAT ( Value / 1000, "0.0" ) & "K",
+        "$" & FORMAT ( Value, "#,0" )
+    )
+
+KPI Colour =
+SWITCH (
+    SELECTEDVALUE ( dim_plan[plan_tier] ),
+    "Enterprise", "#1F3864",
+    "Scale", "#2E75B6",
+    "Growth", "#5B9BD5",
+    "Starter", "#BDD7EE",
+    "#808080"
+)

@@ -1,0 +1,91 @@
+customer_id,customer_name,signup_date,segment,industry,region,channel
+CUST-1000,Aster Group,2024-06-01,Mid-Market,Media,APAC,Paid Search
+CUST-1001,Lumen Digital,2024-02-01,SMB,Manufacturing,North America,Self-Serve Trial
+CUST-1002,Aster Technologies,2024-09-01,SMB,Logistics,APAC,Outbound SDR
+CUST-1003,Nimbus Group,2024-08-01,Mid-Market,SaaS,North America,Outbound SDR
+CUST-1004,Vertex Technologies,2024-10-01,SMB,Healthcare,APAC,Paid Search
+CUST-1005,Cedar Holdings,2025-04-01,SMB,SaaS,North America,Paid Search
+CUST-1006,Bright Works,2025-04-01,Mid-Market,Media,EMEA,Partner Referral
+CUST-1007,Lumen Holdings,2024-11-01,SMB,Manufacturing,APAC,Organic
+CUST-1008,Tandem Digital,2025-09-01,SMB,Logistics,APAC,Outbound SDR
+CUST-1009,Orbit Analytics,2025-02-01,SMB,Manufacturing,North America,Organic
+CUST-1010,Quartz Group,2024-07-01,SMB,Retail,EMEA,Organic
+CUST-1011,Orbit Partners,2024-08-01,SMB,Manufacturing,North America,Organic
+CUST-1012,Harbor Works,2024-04-01,Mid-Market,Healthcare,APAC,Paid Search
+CUST-1013,Northwind Systems,2025-08-01,Enterprise,Logistics,APAC,Self-Serve Trial
+CUST-1014,Quartz Labs,2024-08-01,Mid-Market,Manufacturing,APAC,Outbound SDR
+CUST-1015,Solstice Holdings,2024-11-01,SMB,Financial Services,North America,Organic
+CUST-1016,Northwind Holdings,2024-09-01,SMB,SaaS,EMEA,Partner Referral
+CUST-1017,Aster Labs,2025-02-01,SMB,SaaS,North America,Self-Serve Trial
+CUST-1018,Cobalt Group,2025-01-01,SMB,Manufacturing,APAC,Partner Referral
+CUST-1019,Meridian Works,2025-08-01,SMB,Healthcare,APAC,Outbound SDR
+CUST-1020,Lumen Labs,2024-03-01,SMB,SaaS,North America,Paid Search
+CUST-1021,Summit Collective,2024-11-01,SMB,Manufacturing,North America,Self-Serve Trial
+CUST-1022,Cedar Works,2024-05-01,Mid-Market,Logistics,EMEA,Partner Referral
+CUST-1023,Bright Digital,2024-04-01,Mid-Market,Manufacturing,North America,Organic
+CUST-1024,Lumen Technologies,2024-05-01,SMB,SaaS,APAC,Paid Search
+CUST-1025,Pioneer Technologies,2024-03-01,SMB,Logistics,EMEA,Organic
+CUST-1026,Nimbus Technologies,2025-09-01,SMB,Media,EMEA,Partner Referral
+CUST-1027,Cobalt Digital,2024-12-01,Enterprise,SaaS,EMEA,Organic
+CUST-1028,Ridge Collective,2024-03-01,SMB,SaaS,APAC,Organic
+CUST-1029,Aster Works,2024-10-01,SMB,Retail,North America,Self-Serve Trial
+CUST-1030,Solstice Partners,2024-11-01,SMB,Media,EMEA,Organic
+CUST-1031,Meridian Technologies,2024-12-01,SMB,SaaS,EMEA,Paid Search
+CUST-1032,Cedar Systems,2024-03-01,Enterprise,Financial Services,North America,Outbound SDR
+CUST-1033,Solstice Labs,2024-10-01,Mid-Market,Financial Services,APAC,Self-Serve Trial
+CUST-1034,Bright Collective,2024-06-01,SMB,Financial Services,North America,Outbound SDR
+CUST-1035,Nimbus Collective,2024-11-01,Mid-Market,Logistics,EMEA,Outbound SDR
+CUST-1036,Beacon Group,2024-03-01,Mid-Market,Retail,APAC,Outbound SDR
+CUST-1037,Lumen Group,2024-01-01,Mid-Market,Logistics,APAC,Paid Search
+CUST-1038,Cedar Labs,2024-02-01,Mid-Market,Media,EMEA,Organic
+CUST-1039,Pioneer Holdings,2025-04-01,SMB,Retail,APAC,Organic
+CUST-1040,Northwind Group,2025-04-01,Enterprise,Logistics,APAC,Outbound SDR
+CUST-1041,Aster Digital,2025-02-01,Mid-Market,Financial Services,EMEA,Outbound SDR
+CUST-1042,Nimbus Systems,2024-11-01,Enterprise,Media,EMEA,Outbound SDR
+CUST-1043,Nimbus Labs,2024-06-01,Mid-Market,Healthcare,North America,Self-Serve Trial
+CUST-1044,Summit Analytics,2025-09-01,Mid-Market,SaaS,North America,Partner Referral
+CUST-1045,Summit Partners,2025-06-01,Mid-Market,Media,EMEA,Paid Search
+CUST-1046,Meridian Collective,2024-04-01,Mid-Market,Financial Services,EMEA,Partner Referral
+CUST-1047,Orbit Group,2024-08-01,SMB,Financial Services,APAC,Self-Serve Trial
+CUST-1048,Beacon Technologies,2024-05-01,Mid-Market,Media,EMEA,Partner Referral
+CUST-1049,Harbor Systems,2025-02-01,SMB,Media,EMEA,Self-Serve Trial
+CUST-1050,Meridian Digital,2025-01-01,SMB,SaaS,North America,Organic
+CUST-1051,Quartz Works,2025-01-01,Enterprise,Retail,APAC,Self-Serve Trial
+CUST-1052,Pioneer Digital,2024-04-01,SMB,Healthcare,North America,Self-Serve Trial
+CUST-1053,Quartz Collective,2024-08-01,SMB,Financial Services,APAC,Self-Serve Trial
+CUST-1054,Solstice Works,2024-12-01,Enterprise,Retail,APAC,Partner Referral
+CUST-1055,Ridge Digital,2024-05-01,SMB,SaaS,EMEA,Partner Referral
+CUST-1056,Summit Systems,2025-05-01,SMB,Financial Services,EMEA,Partner Referral
+CUST-1057,Orbit Technologies,2024-08-01,SMB,Financial Services,North America,Outbound SDR
+CUST-1058,Tandem Holdings,2024-08-01,Enterprise,Retail,North America,Partner Referral
+CUST-1059,Tandem Labs,2024-11-01,SMB,Manufacturing,EMEA,Self-Serve Trial
+CUST-1060,Harbor Labs,2025-04-01,SMB,Financial Services,EMEA,Partner Referral
+CUST-1061,Pioneer Analytics,2024-07-01,SMB,SaaS,North America,Partner Referral
+CUST-1062,Northwind Digital,2024-05-01,SMB,Manufacturing,North America,Paid Search
+CUST-1063,Summit Technologies,2024-10-01,SMB,Logistics,APAC,Outbound SDR
+CUST-1064,Harbor Analytics,2024-12-01,Mid-Market,SaaS,North America,Self-Serve Trial
+CUST-1065,Aster Systems,2024-07-01,Mid-Market,Logistics,APAC,Outbound SDR
+CUST-1066,Vertex Partners,2024-10-01,Mid-Market,Media,APAC,Partner Referral
+CUST-1067,Ridge Systems,2025-03-01,SMB,Media,EMEA,Outbound SDR
+CUST-1068,Solstice Analytics,2024-05-01,SMB,Logistics,APAC,Self-Serve Trial
+CUST-1069,Northwind Technologies,2024-06-01,SMB,Healthcare,EMEA,Organic
+CUST-1070,Northwind Collective,2025-04-01,Mid-Market,Retail,North America,Paid Search
+CUST-1071,Ridge Technologies,2024-12-01,SMB,Financial Services,North America,Paid Search
+CUST-1072,Pioneer Collective,2024-10-01,Mid-Market,Media,EMEA,Outbound SDR
+CUST-1073,Beacon Systems,2024-12-01,SMB,Logistics,APAC,Self-Serve Trial
+CUST-1074,Meridian Systems,2024-06-01,SMB,Retail,North America,Outbound SDR
+CUST-1075,Vertex Labs,2024-04-01,SMB,Media,APAC,Outbound SDR
+CUST-1076,Vertex Analytics,2024-04-01,Mid-Market,Logistics,EMEA,Paid Search
+CUST-1077,Tandem Works,2024-12-01,SMB,Logistics,APAC,Self-Serve Trial
+CUST-1078,Meridian Holdings,2025-05-01,Mid-Market,Manufacturing,EMEA,Outbound SDR
+CUST-1079,Summit Digital,2025-07-01,Mid-Market,Retail,EMEA,Paid Search
+CUST-1080,Ridge Analytics,2024-07-01,Mid-Market,Financial Services,North America,Organic
+CUST-1081,Nimbus Holdings,2024-12-01,Mid-Market,Healthcare,APAC,Organic
+CUST-1082,Cobalt Systems,2024-06-01,SMB,Logistics,North America,Organic
+CUST-1083,Bright Technologies,2024-06-01,Mid-Market,Media,APAC,Outbound SDR
+CUST-1084,Vertex Works,2024-08-01,SMB,Manufacturing,APAC,Outbound SDR
+CUST-1085,Northwind Analytics,2025-03-01,SMB,Logistics,APAC,Paid Search
+CUST-1086,Harbor Holdings,2025-05-01,SMB,SaaS,EMEA,Partner Referral
+CUST-1087,Harbor Partners,2024-04-01,SMB,Financial Services,EMEA,Partner Referral
+CUST-1088,Lumen Partners,2024-02-01,SMB,SaaS,EMEA,Outbound SDR
+CUST-1089,Tandem Technologies,2025-09-01,SMB,Retail,EMEA,Paid Search
